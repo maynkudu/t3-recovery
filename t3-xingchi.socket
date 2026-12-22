@@ -1,0 +1,9 @@
+[Unit]
+Description=Local xingchi request socket
+
+[Socket]
+ListenStream=127.0.0.1:17658
+NoDelay=true
+
+[Install]
+WantedBy=sockets.target

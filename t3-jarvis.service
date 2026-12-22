@@ -1,0 +1,12 @@
+[Unit]
+Description=Stream Codex requests to Jarvis with lossless compression
+Requires=t3-jarvis.socket
+After=t3-jarvis.socket
+
+[Service]
+ExecStart=/usr/bin/node %h/Code/Projects/t3-recovery/transport.mjs
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=true
+UMask=0077
+LimitCORE=0

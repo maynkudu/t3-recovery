@@ -1,0 +1,9 @@
+[Unit]
+Description=Local Jarvis request compression socket
+
+[Socket]
+ListenStream=127.0.0.1:17657
+NoDelay=true
+
+[Install]
+WantedBy=sockets.target

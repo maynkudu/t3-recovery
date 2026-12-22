@@ -1,0 +1,9 @@
+[Unit]
+Description=Local omni request socket
+
+[Socket]
+ListenStream=127.0.0.1:17659
+NoDelay=true
+
+[Install]
+WantedBy=sockets.target

@@ -1,0 +1,16 @@
+[Unit]
+Description=Recover interrupted work across local T3 Code providers
+After=t3code.service
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Code/Projects/t3-recovery
+ExecStart=/usr/bin/python3 -EBs %h/Code/Projects/t3-recovery/recovery.py watch
+Restart=on-failure
+RestartSec=20s
+UMask=0077
+Nice=10
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target
